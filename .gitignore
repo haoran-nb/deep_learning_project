@@ -1,0 +1,12 @@
+# PyCharm
+.idea/
+*.iml
+# Python
+venv/
+__pycache__/
+*.pyc
+# 环境
+.env
+# 系统
+.DS_Store
+Thumbs.db

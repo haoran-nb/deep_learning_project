@@ -1,0 +1,6 @@
+sex,length(cm),weight(kg),age
+man,180,NA,21
+man,185,NA,31
+woman,NA,67,24
+man,178,NA,25
+NA,165,NA,29
